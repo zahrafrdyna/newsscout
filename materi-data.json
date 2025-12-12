@@ -1,0 +1,576 @@
+{
+  "siaga": {
+    "title": "Materi Pramuka Siaga",
+    "description": "Materi lengkap untuk peserta didik pramuka siaga",
+    "items": [
+      {
+        "id": "siaga-1",
+        "title": "Seragam Pramuka Siaga",
+        "image": "https://images.unsplash.com/photo-1560439563-0db39b20f4d0?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+        "content": "Seragam pramuka siaga terdiri dari kaos baju pramuka berwarna kuning telur asin dengan celana pendek berwarna coklat tua. Aksesoris meliputi topi lebar berwarna coklat tua dengan pita berwarna kuning telur asin, dasi berbentuk segitiga berwarna kuning telur asin dengan garis tepi berwarna coklat tua, ikat pinggang berwarna coklat tua, dan kaus kaki berwarna coklat tua. Setiap anggota juga menggunakan tongkat pramuka yang terbuat dari kayu dengan panjang sekitar 120 cm.",
+        "sections": [
+          {
+            "title": "Makna Seragam",
+            "content": "Warna kuning telur asin melambangkan sinar matahari yang memberi kehangatan dan terang, sedangkan warna coklat tua melambangkan tanah dan kayu yang merupakan sumber kehidupan. Seragam ini mencerminkan semangat kebersamaan dan kesederhanaan pramuka siaga."
+          },
+          {
+            "title": "Cara Memakai",
+            "content": "Kaos pramuka dikenakan rapi dengan lengan tidak digulung. Celana pendek dipakai dengan panjang di atas lutut. Topi dikenakan dengan rapi dan tidak miring. Dasi diikatkan di leher dengan simpul yang rapi. Ikat pinggang dipakai di pinggang dengan rapi. Kaus kaki dikenakan sampai ke betis."
+          }
+        ]
+      },
+      {
+        "id": "siaga-2",
+        "title": "Salam Pramuka",
+        "image": "https://images.unsplash.com/photo-1560439639-0bfefee2f5d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+        "content": "Salam pramuka dilakukan dengan cara mengangkat tangan kanan dengan telapak tangan menghadap ke arah wajah, ujung jari menyentuh pelipis kanan, dan siku sedikit ke depan. Salam ini dilakukan saat memberi hormat kepada bendera merah putih, kepada para pendiri pramuka, dan kepada para pembina serta kakak pembina.",
+        "sections": [
+          {
+            "title": "Makna Salam Pramuka",
+            "content": "Salam pramuka memiliki makna yang mendalam. Tiga jari yang digunakan melambangkan tiga janji pramuka siaga yaitu janji kepada Allah atau Tuhan Yang Maha Esa, janji kepada negara kesatuan republik Indonesia, dan janji kepada sesama manusia. Gerakan salam ini mencerminkan rasa hormat dan penghargaan yang tinggi."
+          },
+          {
+            "title": "Waktu Penggunaan",
+            "content": "Salam pramuka digunakan saat upacara bendera, saat bertemu dengan pembina atau kakak pembina, saat berdoa, dan saat menyanyikan lagu kebangsaan. Salam ini juga digunakan saat memberi laporan kepada pembina."
+          }
+        ]
+      },
+      {
+        "id": "siaga-3",
+        "title": "Sandi Ambalan",
+        "image": "https://images.unsplash.com/photo-1560439563-fc0f2b2c1a2a?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+        "content": "Sandi ambalan adalah kode rahasia yang digunakan oleh pramuka siaga untuk berkomunikasi dalam kegiatan ambalan. Sandi ini terdiri dari dua huruf yang disatukan menjadi satu kata yang mudah diingat oleh peserta didik siaga.",
+        "sections": [
+          {
+            "title": "Contoh Sandi Ambalan",
+            "content": "Beberapa contoh sandi ambalan yang umum digunakan antara lain: GA untuk Gusti Allah, NE untuk Negara, SA untuk Sesama, OR untuk Orang Tua, KA untuk Kakak, AD untuk Adik, TE untuk Teman, GU untuk Guru, PE untuk Pembina."
+          },
+          {
+            "title": "Tujuan Penggunaan",
+            "content": "Sandi ambalan digunakan untuk melatih daya ingat peserta didik siaga, mempererat keakraban dalam kelompok ambalan, dan sebagai sarana komunikasi yang menyenangkan dalam kegiatan kepramukaan."
+          }
+        ]
+      },
+      {
+        "id": "siaga-4",
+        "title": "Dwi Satya Siaga",
+        "image": "https://images.unsplash.com/photo-1560439563-0db39b20f4d0?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+        "content": "Dwi Satya adalah dua janji yang diucapkan oleh pramuka siaga dalam upacara pelantikan. Kedua janji tersebut adalah: 1) Janji kepada Allah atau Tuhan Yang Maha Esa, dan 2) Janji kepada Negara Kesatuan Republik Indonesia. Dwi Satya menjadi dasar dalam pembentukan karakter pramuka siaga.",
+        "sections": [
+          {
+            "title": "Makna Dwi Satya",
+            "content": "Dwi Satya mengandung nilai-nilai luhur yang harus dihayati oleh setiap pramuka siaga. Janji pertama menunjukkan hubungan vertikal antara manusia dengan Sang Pencipta, sedangkan janji kedua menunjukkan hubungan horizontal antara individu dengan negara dan sesama manusia."
+          },
+          {
+            "title": "Pengamalan Dwi Satya",
+            "content": "Pengamalan Dwi Satya dapat dilakukan dalam kehidupan sehari-hari dengan cara berdoa sebelum melakukan kegiatan, menghormati bendera merah putih, mentaati peraturan, dan menunjukkan sikap sopan santun terhadap orang tua dan guru."
+          }
+        ]
+      },
+      {
+        "id": "siaga-5",
+        "title": "Dwi Dharma Siaga",
+        "image": "https://images.unsplash.com/photo-1560439639-0bfefee2f5d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+        "content": "Dwi Dharma adalah dua kewajiban yang harus dipenuhi oleh pramuka siaga. Kedua kewajiban tersebut adalah: 1) Menjalankan Dwi Satya, dan 2) Menghormati dan menaati Pembina serta Kakak Pembina. Dwi Dharma menjadi pedoman tingkah laku pramuka siaga dalam kehidupan sehari-hari.",
+        "sections": [
+          {
+            "title": "Makna Dwi Dharma",
+            "content": "Dwi Dharma mengandung nilai-nilai disiplin dan rasa hormat yang tinggi. Dengan menjalankan Dwi Dharma, pramuka siaga akan tumbuh menjadi pribadi yang taat, disiplin, dan menghargai orang lain terutama para pembina dan kakak pembina."
+          },
+          {
+            "title": "Contoh Pengamalan",
+            "content": "Contoh pengamalan Dwi Dharma dalam kehidupan sehari-hari adalah dengan selalu mengikuti petunjuk pembina, tidak melawan ketika diberi nasihat, dan menunjukkan sikap sopan terhadap kakak pembina dan sesama anggota ambalan."
+          }
+        ]
+      },
+      {
+        "id": "siaga-6",
+        "title": "Simpul Mati",
+        "image": "https://images.unsplash.com/photo-1560439563-fc0f2b2c1a2a?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+        "content": "Simpul mati adalah simpul yang tidak mudah dibuka kembali setelah ditarik kuat. Simpul ini digunakan untuk mengikat tali yang tidak akan dilepas dalam waktu dekat. Simpul mati merupakan salah satu teknik dasar tali-temali yang harus dikuasai pramuka siaga.",
+        "sections": [
+          {
+            "title": "Cara Membuat Simpul Mati",
+            "content": "Untuk membuat simpul mati, pertama letakkan tali di tangan kanan dan kiri. Lilitkan ujung tali kanan ke arah kiri melewati tali kiri. Masukkan ujung tali kanan ke dalam lubang yang terbentuk. Tarik kedua ujung tali dengan kuat untuk mengencangkan simpul."
+          },
+          {
+            "title": "Penggunaan Simpul Mati",
+            "content": "Simpul mati digunakan untuk mengikat tali pada tiang bendera, mengikat barang bawaan, atau menghubungkan dua tali yang berbeda ukuran. Simpul ini sangat kuat dan tidak akan lepas meskipun ditarik kuat."
+          }
+        ]
+      },
+      {
+        "id": "siaga-7",
+        "title": "Simpul Hidup",
+        "image": "https://images.unsplash.com/photo-1560439639-0bfefee2f5d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+        "content": "Simpul hidup adalah simpul yang mudah dibuka kembali setelah digunakan. Simpul ini digunakan untuk mengikat tali yang akan dilepas dalam waktu dekat. Simpul hidup juga merupakan teknik dasar tali-temali yang penting untuk dipelajari pramuka siaga.",
+        "sections": [
+          {
+            "title": "Cara Membuat Simpul Hidup",
+            "content": "Untuk membuat simpul hidup, buatlah lingkaran pada tali dengan ujung tali menghadap ke arah tubuh. Masukkan ujung tali yang menghadap ke tubuh ke dalam lingkaran tadi. Tarik ujung tali yang satunya untuk mengencangkan simpul."
+          },
+          {
+            "title": "Penggunaan Simpul Hidup",
+            "content": "Simpul hidup digunakan untuk mengikat tali pada leher, mengikat barang yang mudah rusak, atau menghubungkan tali sementara. Simpul ini mudah dibuka dengan menarik ujung tali yang membentuk lingkaran."
+          }
+        ]
+      }
+    ]
+  },
+  "penggalang": {
+    "title": "Materi Pramuka Penggalang",
+    "description": "Materi lengkap untuk peserta didik pramuka penggalang",
+    "items": [
+      {
+        "id": "penggalang-1",
+        "title": "Seragam Pramuka Penggalang",
+        "image": "https://images.unsplash.com/photo-1560439563-0db39b20f4d0?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+        "content": "Seragam pramuka penggalang terdiri dari kemeja berwarna coklat muda dengan celana panjang berwarna coklat tua untuk laki-laki, dan rok atau celana panjang berwarna coklat tua untuk perempuan. Aksesoris meliputi topi berbentuk kupluk berwarna coklat tua, dasi berbentuk segitiga berwarna coklat tua dengan garis tepi berwarna kuning emas, ikat pinggang berwarna coklat tua, dan kaus kaki berwarna hitam.",
+        "sections": [
+          {
+            "title": "Makna Seragam",
+            "content": "Warna coklat muda melambangkan kayu yang masih muda dan sedang tumbuh, sedangkan warna coklat tua melambangkan kayu yang kuat dan kokoh. Kombinasi warna ini mencerminkan peserta didik pramuka penggalang yang sedang dalam tahap tumbuh dan berkembang menjadi pribadi yang kuat dan kokoh."
+          },
+          {
+            "title": "Tanda Kecakapan Khusus",
+            "content": "Pramuka penggalang dapat mengenakan tanda kecakapan khusus (TKK) sesuai dengan bidang keahlian yang telah dikuasai. TKK dikenakan di lengan baju kemeja sebelah kiri. Setiap TKK memiliki bentuk dan warna yang berbeda sesuai dengan bidang keahlian."
+          }
+        ]
+      },
+      {
+        "id": "penggalang-2",
+        "title": "Salam Pramuka Penggalang",
+        "image": "https://images.unsplash.com/photo-1560439639-0bfefee2f5d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+        "content": "Salam pramuka penggalang dilakukan dengan cara mengangkat tangan kanan dengan telapak tangan menghadap ke arah wajah, ujung jari menyentuh pelipis kanan, dan siku sedikit ke depan. Salam ini dilakukan saat memberi hormat kepada bendera merah putih, kepada para pendiri pramuka, dan kepada para pembina serta kakak pembina.",
+        "sections": [
+          {
+            "title": "Perbedaan dengan Salam Siaga",
+            "content": "Salam pramuka penggalang memiliki bentuk yang sama dengan salam siaga namun memiliki makna yang lebih dalam. Untuk penggalang, salam ini tidak hanya merupakan bentuk penghormatan tetapi juga komitmen terhadap janji dan nilai-nilai kepramukaan."
+          },
+          {
+            "title": "Waktu Penggunaan",
+            "content": "Salam pramuka penggalang digunakan saat upacara bendera, saat bertemu dengan pembina atau kakak pembina, saat berdoa, saat menyanyikan lagu kebangsaan, dan saat memberi laporan kepada pembina."
+          }
+        ]
+      },
+      {
+        "id": "penggalang-3",
+        "title": "Tri Satya",
+        "image": "https://images.unsplash.com/photo-1560439563-fc0f2b2c1a2a?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+        "content": "Tri Satya adalah tiga janji yang diucapkan oleh pramuka penggalang dalam upacara pelantikan. Ketiga janji tersebut adalah: 1) Menjalankan kewajiban terhadap Allah atau Tuhan Yang Maha Esa, Negara Kesatuan Republik Indonesia, dan sesama manusia; 2) Menolong sesama hidup dan mempersiapkan diri membangun masyarakat yang makmur, adil, dan bahagia; 3) Menjunjung tinggi kehormatan pramuka dan mengamalkan Pancasila.",
+        "sections": [
+          {
+            "title": "Makna Tri Satya",
+            "content": "Tri Satya merupakan landasan moral dan etika dalam kehidupan sehari-hari seorang pramuka penggalang. Ketiga janji ini mengandung nilai-nilai luhur yang harus dihayati dan diamalkan oleh setiap pramuka penggalang dalam kehidupan bermasyarakat, berbangsa, dan bernegara."
+          },
+          {
+            "title": "Pengamalan Tri Satya",
+            "content": "Pengamalan Tri Satya dapat dilakukan dalam berbagai kegiatan sehari-hari seperti menjalankan kewajiban sebagai warga negara, menolong sesama yang membutuhkan, menjaga kehormatan diri sendiri dan orang lain, serta mengamalkan nilai-nilai Pancasila dalam kehidupan nyata."
+          }
+        ]
+      },
+      {
+        "id": "penggalang-4",
+        "title": "Dasa Darma",
+        "image": "https://images.unsplash.com/photo-1560439639-0bfefee2f5d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+        "content": "Dasa Darma adalah sepuluh kodrat kejiwaan yang harus dihayati dan diamalkan oleh setiap pramuka penggalang. Kesepuluh kodrat tersebut adalah: 1) Takwa kepada Tuhan Yang Maha Esa, 2) Cinta alam dan kasih sayang sesama manusia, 3) Patriot yang sopan dan kesatria, 4) Patuh dan suka bermusyawarah, 5) Rela menolong dan tabah, 6) Rajin, gembira, dan disiplin, 7) Hemat, bergaul, dan cinta bersih, 8) Trampil, inisiatif, dan berkreativitas, 9) Jujur, adil, dan setia, 10) Bertanggung jawab dan dapat dipercaya.",
+        "sections": [
+          {
+            "title": "Makna Dasa Darma",
+            "content": "Dasa Darma merupakan pedoman hidup seorang pramuka penggalang dalam membentuk karakter yang baik. Setiap darma memiliki nilai-nilai luhur yang harus dihayati dan diamalkan dalam kehidupan sehari-hari."
+          },
+          {
+            "title": "Penerapan Dasa Darma",
+            "content": "Dasa Darma diterapkan dalam kehidupan sehari-hari melalui sikap dan perilaku positif terhadap diri sendiri, keluarga, sekolah, masyarakat, dan negara. Contohnya dengan menunjukkan sikap jujur, disiplin, dan gotong royong."
+          }
+        ]
+      },
+      {
+        "id": "penggalang-5",
+        "title": "Baris-Berbaris",
+        "image": "https://images.unsplash.com/photo-1560439563-0db39b20f4d0?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+        "content": "Baris-berbaris adalah teknik dasar dalam kepramukaan yang melatih disiplin, kesatuan, dan keteraturan. Teknik ini penting untuk dilakukan dalam upacara bendera, kegiatan perkemahan, dan latihan kepramukaan.",
+        "sections": [
+          {
+            "title": "Perintah Dasar",
+            "content": "Perintah dasar baris-berbaris meliputi: 1) Hormat, 2) Lepas hormat, 3) Mundur, 4) Balik kanan/kiri, 5) Langkahkan kanan/kiri, 6) Istirahat, 7) Tegak. Setiap perintah memiliki gerakan spesifik yang harus dilakukan dengan tepat."
+          },
+          {
+            "title": "Manfaat Baris-Berbaris",
+            "content": "Baris-berbaris melatih kedisiplinan, ketertiban, dan rasa tanggung jawab terhadap kelompok. Melalui latihan ini, pramuka penggalang akan tumbuh menjadi pribadi yang disiplin dan menghargai norma-norma sosial."
+          }
+        ]
+      },
+      {
+        "id": "penggalang-6",
+        "title": "Pasukan Baris-Berbaris (PBB)",
+        "image": "https://images.unsplash.com/photo-1560439639-0bfefee2f5d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+        "content": "Pasukan Baris-Berbaris (PBB) adalah bentuk latihan baris-berbaris yang dilakukan secara kelompok. PBB melibatkan koordinasi antar anggota kelompok untuk membentuk formasi-formasi tertentu.",
+        "sections": [
+          {
+            "title": "Formasi Dasar",
+            "content": "Formasi dasar dalam PBB meliputi: 1) Melebar, 2) Menutup, 3) Membelah, 4) Mengumpul, 5) Membentuk lingkaran, 6) Membentuk garis lurus. Setiap formasi memiliki tujuan dan manfaat tersendiri dalam kegiatan kepramukaan."
+          },
+          {
+            "title": "Komando dalam PBB",
+            "content": "Komando dalam PBB dilakukan oleh pembina atau kakak pembina yang bertindak sebagai komandan. Komando harus jelas, tegas, dan dapat didengar oleh seluruh anggota pasukan agar gerakan dapat dilakukan dengan serentak."
+          }
+        ]
+      },
+      {
+        "id": "penggalang-7",
+        "title": "Sandi dan Kode",
+        "image": "https://images.unsplash.com/photo-1560439563-fc0f2b2c1a2a?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+        "content": "Sandi dan kode adalah sistem komunikasi rahasia yang digunakan dalam kepramukaan. Sistem ini melatih kemampuan pramuka dalam berkomunikasi secara efektif dan aman.",
+        "sections": [
+          {
+            "title": "Jenis-jenis Sandi",
+            "content": "Jenis-jenis sandi yang digunakan dalam kepramukaan antara lain: 1) Sandi Morse, 2) Sandi Semaphore, 3) Sandi Angka, 4) Sandi Rumput, 5) Sandi Kotak. Setiap jenis sandi memiliki aturan dan cara penggunaan yang berbeda."
+          },
+          {
+            "title": "Tujuan Penggunaan Sandi",
+            "content": "Sandi digunakan untuk melatih kemampuan observasi, memori, dan komunikasi pramuka. Selain itu, sandi juga digunakan dalam kegiatan perkemahan untuk berkomunikasi secara rahasia dan menyenangkan."
+          }
+        ]
+      },
+      {
+        "id": "penggalang-8",
+        "title": "Pionering",
+        "image": "https://images.unsplash.com/photo-1560439639-0bfefee2f5d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+        "content": "Pionering adalah teknik membuat struktur dari kayu dan tali untuk berbagai keperluan dalam kegiatan kepramukaan. Pionering merupakan salah satu keahlian penting yang harus dikuasai pramuka penggalang.",
+        "sections": [
+          {
+            "title": "Dasar Pionering",
+            "content": "Dasar dalam pionering meliputi: 1) Memilih kayu yang tepat, 2) Menyambung tali dengan berbagai simpul, 3) Membuat konstruksi yang stabil, 4) Menghitung kebutuhan material. Semua dasar ini harus dikuasai sebelum membuat struktur pionering yang kompleks."
+          },
+          {
+            "title": "Contoh Proyek Pionering",
+            "content": "Contoh proyek pionering yang umum dibuat antara lain: 1) Menara pengintai, 2) Tandu, 3) Rakit, 4) Jembatan tali, 5) Gapura. Setiap proyek memiliki tingkat kesulitan dan manfaat yang berbeda dalam kegiatan kepramukaan."
+          }
+        ]
+      }
+    ]
+  },
+  "penegak": {
+    "title": "Materi Pramuka Penegak",
+    "description": "Materi lengkap untuk peserta didik pramuka penegak",
+    "items": [
+      {
+        "id": "penegak-1",
+        "title": "Seragam Pramuka Penegak",
+        "image": "https://images.unsplash.com/photo-1560439563-0db39b20f4d0?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+        "content": "Seragam pramuka penegak terdiri dari kemeja berwarna coklat muda dengan celana panjang berwarna coklat tua untuk laki-laki, dan rok atau celana panjang berwarna coklat tua untuk perempuan. Aksesoris meliputi topi berbentuk kupluk berwarna coklat tua, dasi berbentuk segitiga berwarna coklat tua dengan garis tepi berwarna kuning emas, ikat pinggang berwarna coklat tua, dan kaus kaki berwarna hitam.",
+        "sections": [
+          {
+            "title": "Perbedaan dengan Penggalang",
+            "content": "Perbedaan utama seragam penegak dengan penggalang adalah pada bentuk topi dan dasi. Topi penegak berbentuk kupluk yang lebih tinggi dan tegak, sedangkan dasi penegak memiliki bentuk dan ukuran yang sedikit berbeda."
+          },
+          {
+            "title": "Tanda Jabatan",
+            "content": "Pramuka penegak yang menjabat dalam struktur organisasi gugus depan dapat mengenakan tanda jabatan sesuai dengan posisinya. Tanda jabatan dikenakan di lengan baju kemeja sebelah kiri di bawah tanda kecakapan khusus."
+          }
+        ]
+      },
+      {
+        "id": "penegak-2",
+        "title": "Salam Pramuka Penegak",
+        "image": "https://images.unsplash.com/photo-1560439639-0bfefee2f5d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+        "content": "Salam pramuka penegak dilakukan dengan cara mengangkat tangan kanan dengan telapak tangan menghadap ke arah wajah, ujung jari menyentuh pelipis kanan, dan siku sedikit ke depan. Salam ini dilakukan saat memberi hormat kepada bendera merah putih, kepada para pendiri pramuka, dan kepada para pembina serta kakak pembina.",
+        "sections": [
+          {
+            "title": "Signifikansi Salam",
+            "content": "Bagi pramuka penegak, salam pramuka bukan hanya bentuk penghormatan tetapi juga manifestasi komitmen terhadap Tri Satya dan Dasa Darma. Salam ini mencerminkan kedewasaan spiritual dan mental seorang penegak."
+          },
+          {
+            "title": "Etika Penggunaan",
+            "content": "Salam pramuka penegak digunakan dalam situasi formal seperti upacara bendera, pertemuan resmi, dan saat bertemu dengan pembina atau tamu undangan. Etika penggunaan salam harus dipahami dan diterapkan dengan benar."
+          }
+        ]
+      },
+      {
+        "id": "penegak-3",
+        "title": "Navigasi Darat",
+        "image": "https://images.unsplash.com/photo-1560439563-fc0f2b2c1a2a?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+        "content": "Navigasi darat adalah kemampuan untuk menentukan arah dan posisi di medan yang tidak dikenal dengan menggunakan alat bantu seperti kompas, peta topografi, dan bantuan alam sekitar. Kemampuan ini sangat penting untuk kegiatan perkemahan dan penjelajahan alam.",
+        "sections": [
+          {
+            "title": "Penggunaan Kompas",
+            "content": "Kompas prisma adalah alat navigasi utama yang digunakan dalam kepramukaan. Cara menggunakannya adalah dengan meletakkan kompas secara datar, membuka penutup kaca pembesar, dan memastikan jarum magnet dapat bergerak bebas. Arah utara magnetik ditunjukkan oleh jarum kompas yang berwarna merah."
+          },
+          {
+            "title": "Membaca Peta Topografi",
+            "content": "Peta topografi adalah peta yang menunjukkan bentuk permukaan bumi dengan menggunakan garis kontur. Garis kontur yang rapat menunjukkan daerah berbukit atau curam, sedangkan garis kontur yang jarang menunjukkan daerah yang datar. Simbol-simbol pada peta harus dipelajari untuk memahami informasi yang disajikan."
+          }
+        ]
+      },
+      {
+        "id": "penegak-4",
+        "title": "Survival di Alam Bebas",
+        "image": "https://images.unsplash.com/photo-1560439639-0bfefee2f5d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+        "content": "Survival di alam bebas adalah kemampuan bertahan hidup ketika berada di alam liar tanpa fasilitas modern. Kemampuan ini mencakup penyediaan makanan, air, tempat berlindung, dan pertolongan pertama.",
+        "sections": [
+          {
+            "title": "Kebutuhan Dasar",
+            "content": "Prioritas dalam survival adalah: 1) Perlindungan dari cuaca ekstrem, 2) Pertolongan pertama untuk cedera, 3) Sinyal untuk minta bantuan, 4) Air bersih, 5) Makanan. Urutan prioritas ini penting untuk meningkatkan peluang bertahan hidup."
+          },
+          {
+            "title": "Teknik Dasar Survival",
+            "content": "Teknik dasar survival meliputi: membuat api tanpa korek api, menemukan dan mengolah air minum, membuat tempat berlindung dari bahan alam, mengenal tumbuhan yang bisa dimakan, dan membuat sinyal darurat."
+          }
+        ]
+      },
+      {
+        "id": "penegak-5",
+        "title": "Penggunaan Kompas",
+        "image": "https://images.unsplash.com/photo-1560439563-0db39b20f4d0?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+        "content": "Kompas adalah alat navigasi yang menggunakan medan magnet bumi untuk menentukan arah. Dalam kepramukaan, kompas prisma adalah jenis kompas yang paling umum digunakan karena akurasinya dan dilengkapi kaca pembesar.",
+        "sections": [
+          {
+            "title": "Bagian-bagian Kompas",
+            "content": "Bagian-bagian utama kompas prisma meliputi: 1) Jarum magnet, 2) Dial arah, 3) Kaca pembesar, 4) Tutup kompas, 5) Pelat dasar, 6) Panah arah perjalanan. Memahami bagian-bagian ini penting untuk menggunakan kompas secara efektif."
+          },
+          {
+            "title": "Teknik Menggunakan Kompas",
+            "content": "Teknik menggunakan kompas meliputi: 1) Mengatur kompas secara datar, 2) Memastikan jarum magnet bergerak bebas, 3) Memutar dial hingga panah utara sesuai dengan jarum magnet, 4) Mengarahkan panah arah perjalanan ke tujuan, 5) Mengikuti arah yang ditunjukkan."
+          }
+        ]
+      },
+      {
+        "id": "penegak-6",
+        "title": "Membangun Tenda",
+        "image": "https://images.unsplash.com/photo-1560439639-0bfefee2f5d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+        "content": "Membangun tenda adalah keterampilan penting dalam kegiatan perkemahan. Tenda berfungsi sebagai tempat berlindung dari cuaca dan tempat istirahat selama perkemahan.",
+        "sections": [
+          {
+            "title": "Jenis-jenis Tenda",
+            "content": "Jenis-jenis tenda yang umum digunakan dalam kepramukaan antara lain: 1) Tenda A-Frame, 2) Tenda Ridgeline, 3) Tenda Poncho, 4) Tenda Tarpon. Setiap jenis tenda memiliki kelebihan dan kekurangan sesuai dengan kondisi lapangan."
+          },
+          {
+            "title": "Langkah Membangun Tenda",
+            "content": "Langkah membangun tenda meliputi: 1) Memilih lokasi yang datar dan aman, 2) Menentukan arah pintu tenda menghadap ke arah yang tepat, 3) Memasang tiang tenda, 4) Mengaitkan tali pengaman, 5) Memastikan tenda tegak dan stabil."
+          }
+        ]
+      }
+    ]
+  },
+  "pandega": {
+    "title": "Materi Pramuka Pandega",
+    "description": "Materi lengkap untuk peserta didik pramuka pandega",
+    "items": [
+      {
+        "id": "pandega-1",
+        "title": "Seragam Pramuka Pandega",
+        "image": "https://images.unsplash.com/photo-1560439563-0db39b20f4d0?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+        "content": "Seragam pramuka pandega terdiri dari kemeja berwarna coklat muda dengan celana panjang berwarna hitam untuk laki-laki, dan rok atau celana panjang berwarna hitam untuk perempuan. Aksesoris meliputi dasi berbentuk segitiga berwarna hitam dengan garis tepi berwarna kuning emas, ikat pinggang berwarna hitam, dan kaus kaki berwarna hitam.",
+        "sections": [
+          {
+            "title": "Perbedaan dengan Penegak",
+            "content": "Perbedaan utama seragam pandega dengan penegak adalah pada warna celana/rok dan dasi. Pandega menggunakan celana/rok berwarna hitam dan dasi berwarna hitam, sedangkan penegak menggunakan celana/rok berwarna coklat tua dan dasi berwarna coklat tua."
+          },
+          {
+            "title": "Tanda Kecakapan Umum",
+            "content": "Pramuka pandega dapat mengenakan tanda kecakapan umum (TKU) yang menunjukkan tingkat pencapaian kemampuan umum dalam kepramukaan. TKU dikenakan di lengan baju kemeja sebelah kiri sesuai dengan tingkatannya."
+          }
+        ]
+      },
+      {
+        "id": "pandega-2",
+        "title": "Kepemimpinan Pramuka",
+        "image": "https://images.unsplash.com/photo-1560439563-fc0f2b2c1a2a?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+        "content": "Kepemimpinan dalam kepramukaan didasarkan pada prinsip memimpin dengan memberi teladan, membangun kepercayaan, dan mendorong perkembangan anggota. Seorang pemimpin pramuka harus memiliki integritas, komunikasi yang baik, dan kemampuan mengambil keputusan yang tepat.",
+        "sections": [
+          {
+            "title": "Gaya Kepemimpinan",
+            "content": "Terdapat beberapa gaya kepemimpinan dalam kepramukaan, yaitu kepemimpinan otoriter, kepemimpinan demokratis, dan kepemimpinan laissez-faire. Kepemimpinan demokratis paling sesuai dengan nilai-nilai kepramukaan karena melibatkan partisipasi anggota dalam pengambilan keputusan."
+          },
+          {
+            "title": "Penerapan dalam Gudep",
+            "content": "Dalam gugus depan, pramuka pandega dapat menerapkan kepemimpinan dengan menjadi pembina muda, memimpin ambalan siaga, atau menjadi koordinator kegiatan. Mereka juga dapat mengembangkan program pembinaan bagi pramuka yang lebih muda."
+          }
+        ]
+      },
+      {
+        "id": "pandega-3",
+        "title": "Manajemen Kegiatan",
+        "image": "https://images.unsplash.com/photo-1560439639-0bfefee2f5d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+        "content": "Manajemen kegiatan adalah kemampuan merencanakan, mengorganisir, melaksanakan, dan mengendalikan kegiatan pramuka. Kemampuan ini penting bagi pramuka pandega yang akan menjadi pembina atau pengurus gugus depan.",
+        "sections": [
+          {
+            "title": "Tahapan Manajemen",
+            "content": "Tahapan manajemen kegiatan meliputi: 1) Perencanaan, 2) Pengorganisasian, 3) Pelaksanaan, 4) Pengendalian, 5) Evaluasi. Setiap tahapan harus dilakukan dengan sistematis untuk memastikan keberhasilan kegiatan."
+          },
+          {
+            "title": "Komponen Perencanaan",
+            "content": "Komponen perencanaan kegiatan meliputi: 1) Tujuan kegiatan, 2) Sasaran peserta, 3) Waktu dan tempat pelaksanaan, 4) Anggaran biaya, 5) Personel yang terlibat, 6) Metode pelaksanaan, 7) Evaluasi hasil."
+          }
+        ]
+      },
+      {
+        "id": "pandega-4",
+        "title": "Metode Pramuka",
+        "image": "https://images.unsplash.com/photo-1560439563-0db39b20f4d0?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+        "content": "Metode pramuka adalah pendekatan pendidikan non-formal yang digunakan dalam kepramukaan untuk membentuk karakter dan keterampilan peserta didik. Metode ini berbeda dengan metode pendidikan formal di sekolah.",
+        "sections": [
+          {
+            "title": "Unsur Metode Pramuka",
+            "content": "Unsur metode pramuka meliputi: 1) Belajar sambil bermain, 2) Belajar sambil bekerja, 3) Belajar dengan meniru, 4) Belajar dengan pengalaman langsung, 5) Belajar dengan sistem gugus depan. Kelima unsur ini saling terkait dan mendukung proses pembelajaran."
+          },
+          {
+            "title": "Penerapan dalam Pembinaan",
+            "content": "Dalam pembinaan pramuka, metode pramuka diterapkan dengan cara memberikan pengalaman langsung kepada peserta didik, menggunakan pendekatan kelompok kecil, dan memfasilitasi proses belajar yang aktif dan menyenangkan."
+          }
+        ]
+      },
+      {
+        "id": "pandega-5",
+        "title": "Advokasi Pramuka",
+        "image": "https://images.unsplash.com/photo-1560439639-0bfefee2f5d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+        "content": "Advokasi pramuka adalah tindakan memperjuangkan isu-isu sosial, lingkungan, dan kebangsaan melalui pendekatan edukatif dan partisipatif. Pramuka pandega memiliki peran penting dalam advokasi karena sudah memiliki kapasitas dan pemahaman yang cukup.",
+        "sections": [
+          {
+            "title": "Isu-isu Advokasi",
+            "content": "Isu-isu yang dapat diadvokasi oleh pramuka antara lain: 1) Lingkungan hidup, 2) Pendidikan inklusif, 3) Anti kekerasan terhadap anak, 4) Kesehatan reproduksi remaja, 5) Pencegahan narkoba, 6) Pelestarian budaya lokal."
+          },
+          {
+            "title": "Strategi Advokasi",
+            "content": "Strategi advokasi pramuka meliputi: 1) Edukasi kepada sesama pramuka dan masyarakat, 2) Kampanye media sosial, 3) Kegiatan aksi nyata di lapangan, 4) Kerjasama dengan organisasi lain, 5) Penyusunan rekomendasi kebijakan."
+          }
+        ]
+      }
+    ]
+  },
+  "sku-skk": {
+    "title": "Materi SKU & SKK",
+    "description": "Syarat Kecakapan Umum dan Syarat Kecakapan Khusus",
+    "items": [
+      {
+        "id": "sku-skk-1",
+        "title": "SKU (Syarat Kecakapan Umum)",
+        "image": "https://images.unsplash.com/photo-1560439563-0db39b20f4d0?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+        "content": "SKU adalah syarat kecakapan umum yang harus dipenuhi oleh setiap pramuka untuk mencapai tingkatan yang lebih tinggi. SKU terdiri dari 12 syarat yang mencakup pengetahuan tentang pramuka, keterampilan dasar, dan sikap kepribadian yang baik.",
+        "sections": [
+          {
+            "title": "Contoh SKU",
+            "content": "Beberapa contoh SKU antara lain: menghafal dan memahami Pancasila, menghafal dan memahami Tri Satya dan Dasa Darma, menghafal dan memahami lagu kebangsaan Indonesia Raya, mengetahui sejarah dan arti lambang negara, mengetahui hak dan kewajiban warga negara, dan mampu memberi pertolongan pertama pada kecelakaan ringan."
+          },
+          {
+            "title": "Proses Pengujian",
+            "content": "Setiap SKU harus diuji oleh pembina atau kakak pembina yang berwenang. Peserta didik harus dapat menjelaskan dan mempraktikkan setiap syarat dengan baik. Setelah lulus uji, peserta didik akan mendapatkan tanda kecakapan umum sesuai dengan tingkatannya."
+          }
+        ]
+      },
+      {
+        "id": "sku-skk-2",
+        "title": "SKK (Syarat Kecakapan Khusus)",
+        "image": "https://images.unsplash.com/photo-1560439639-0bfefee2f5d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+        "content": "SKK adalah syarat kecakapan khusus yang berkaitan dengan bidang keahlian tertentu. SKK terdiri dari berbagai bidang seperti teknik, alam, kesehatan, seni, dan olahraga. Setiap bidang memiliki tingkatan yang berbeda sesuai dengan tingkat kemahiran.",
+        "sections": [
+          {
+            "title": "Bidang SKK",
+            "content": "Bidang SKK meliputi: Teknologi dan Rekayasa, Alam dan Lingkungan, Kesehatan dan Keselamatan, Seni dan Budaya, Olahraga dan Rekreasi, Keterampilan dan Kewirausahaan, serta Kepemimpinan dan Manajemen. Setiap bidang memiliki syarat dan penilaian yang berbeda."
+          },
+          {
+            "title": "Tanda Kecakapan Khusus",
+            "content": "Setelah lulus uji SKK, peserta didik akan mendapatkan tanda kecakapan khusus (TKK) yang berbentuk pita berwarna dengan simbol sesuai bidang keahlian. TKK dikenakan di lengan baju kemeja sebelah kiri sebagai tanda pencapaian kemampuan khusus."
+          }
+        ]
+      },
+      {
+        "id": "sku-skk-3",
+        "title": "SKU 1: Pancasila",
+        "image": "https://images.unsplash.com/photo-1560439563-0db39b20f4d0?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+        "content": "SKU 1 mengharuskan pramuka untuk menghafal dan memahami Pancasila sebagai dasar negara Indonesia. Pancasila terdiri dari lima sila yang mengandung nilai-nilai luhur bangsa Indonesia.",
+        "sections": [
+          {
+            "title": "Kelima Sila Pancasila",
+            "content": "Kelima sila Pancasila adalah: 1) Ketuhanan Yang Maha Esa, 2) Kemanusiaan yang adil dan beradab, 3) Persatuan Indonesia, 4) Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan, 5) Keadilan sosial bagi seluruh rakyat Indonesia."
+          },
+          {
+            "title": "Penerapan Pancasila",
+            "content": "Pancasila diterapkan dalam kehidupan sehari-hari pramuka melalui sikap dan perilaku yang mencerminkan nilai-nilai kelima sila, seperti menghormat kepada Tuhan Yang Maha Esa, menghargai perbedaan, menjaga persatuan, bermusyawarah dengan bijak, dan menolong sesama yang membutuhkan."
+          }
+        ]
+      },
+      {
+        "id": "sku-skk-4",
+        "title": "SKU 2: Bendera Merah Putih",
+        "image": "https://images.unsplash.com/photo-1560439639-0bfefee2f5d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+        "content": "SKU 2 mengharuskan pramuka untuk mengenal sejarah dan etika pengibaran bendera negara Indonesia. Bendera Merah Putih adalah simbol identitas dan kedaulatan bangsa Indonesia.",
+        "sections": [
+          {
+            "title": "Sejarah Bendera Merah Putih",
+            "content": "Bendera Merah Putih pertama kali dikibarkan pada tanggal 17 Agustus 1945 sebagai bendera negara Republik Indonesia. Desain bendera dengan warna merah dan putih memiliki makna filosofis yang mendalam tentang jiwa bangsa Indonesia."
+          },
+          {
+            "title": "Etika Pengibaran",
+            "content": "Etika pengibaran bendera meliputi: 1) Mengenakan pakaian yang rapi dan sopan, 2) Berdiri dengan sikap sempurna saat upacara, 3) Memberikan penghormatan yang layak, 4) Menjaga kesucian bendera dengan tidak mencemarkannya, 5) Memahami makna dan sejarah bendera."
+          }
+        ]
+      },
+      {
+        "id": "sku-skk-5",
+        "title": "SKU 3: Bhinneka Tunggal Ika",
+        "image": "https://images.unsplash.com/photo-1560439563-fc0f2b2c1a2a?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+        "content": "SKU 3 mengharuskan pramuka untuk memahami arti persatuan dalam keberagaman bangsa Indonesia. Bhinneka Tunggal Ika yang berarti 'Berbeda-beda tetapi tetap satu' menjadi motto negara Indonesia.",
+        "sections": [
+          {
+            "title": "Makna Bhinneka Tunggal Ika",
+            "content": "Bhinneka Tunggal Ika mengandung pesan bahwa meskipun bangsa Indonesia terdiri dari berbagai suku, agama, ras, dan golongan, namun semua itu tetap menjadi satu kesatuan dalam bingkai Negara Kesatuan Republik Indonesia."
+          },
+          {
+            "title": "Implementasi dalam Kehidupan",
+            "content": "Implementasi Bhinneka Tunggal Ika dalam kehidupan sehari-hari pramuka melalui sikap menghormati perbedaan, menjalin persaudaraan antar sesama, tidak membeda-bedakan teman berdasarkan latar belakang, dan memperkuat persatuan bangsa."
+          }
+        ]
+      },
+      {
+        "id": "sku-skk-6",
+        "title": "SKU 4: NKRI",
+        "image": "https://images.unsplash.com/photo-1560439639-0bfefee2f5d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+        "content": "SKU 4 mengharuskan pramuka untuk mengenal wilayah Negara Kesatuan Republik Indonesia. NKRI terdiri dari 34 provinsi dengan berbagai kekayaan alam, budaya, dan potensi yang dimiliki setiap daerah.",
+        "sections": [
+          {
+            "title": "Wilayah NKRI",
+            "content": "NKRI terbagi dalam 34 provinsi yang tersebar di 3 pulau besar (Sumatra, Jawa, Kalimantan, Sulawesi, Papua) dan ribuan pulau kecil. Setiap provinsi memiliki ibu kota, luas wilayah, jumlah penduduk, dan kekhasan tersendiri."
+          },
+          {
+            "title": "Pentingnya Menjaga NKRI",
+            "content": "Menjaga NKRI adalah tanggung jawab setiap warga negara, termasuk pramuka. Hal ini dapat dilakukan dengan cara mencintai produk dalam negeri, menjaga keutuhan wilayah, menghormati perbedaan antar daerah, dan memperkuat rasa kebangsaan."
+          }
+        ]
+      },
+      {
+        "id": "sku-skk-7",
+        "title": "SKK Umum",
+        "image": "https://images.unsplash.com/photo-1560439563-0db39b20f4d0?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+        "content": "SKK Umum adalah syarat kecakapan khusus yang bersifat umum dan dapat diikuti oleh pramuka dari tingkat siaga hingga pandega. SKK Umum mencakup berbagai bidang keahlian yang relevan dengan kehidupan sehari-hari.",
+        "sections": [
+          {
+            "title": "Bidang SKK Umum",
+            "content": "Bidang SKK Umum meliputi: 1) Keterampilan rumah tangga, 2) Keterampilan pertanian, 3) Keterampilan teknologi informasi, 4) Keterampilan kewirausahaan, 5) Keterampilan kesehatan dasar. Setiap bidang memiliki tingkatan yang berbeda."
+          },
+          {
+            "title": "Manfaat SKK Umum",
+            "content": "SKK Umum memberikan manfaat langsung dalam kehidupan sehari-hari, seperti meningkatkan kemandirian, mengembangkan keterampilan praktis, dan membuka peluang untuk pengembangan diri lebih lanjut di masa depan."
+          }
+        ]
+      },
+      {
+        "id": "sku-skk-8",
+        "title": "SKK Bidang",
+        "image": "https://images.unsplash.com/photo-1560439639-0bfefee2f5d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80",
+        "content": "SKK Bidang adalah syarat kecakapan khusus yang berfokus pada bidang keahlian tertentu sesuai dengan minat dan bakat peserta didik. SKK Bidang memberikan kesempatan untuk mengembangkan keahlian secara mendalam.",
+        "sections": [
+          {
+            "title": "Bidang Keahlian",
+            "content": "Bidang keahlian dalam SKK Bidang meliputi: Teknologi dan Rekayasa, Alam dan Lingkungan, Kesehatan dan Keselamatan, Seni dan Budaya, Olahraga dan Rekreasi, Keterampilan dan Kewirausahaan, serta Kepemimpinan dan Manajemen. Setiap bidang memiliki spesifikasi syarat yang berbeda."
+          },
+          {
+            "title": "Proses Sertifikasi",
+            "content": "Proses sertifikasi SKK Bidang meliputi: 1) Pemilihan bidang keahlian, 2) Pelatihan dan pembinaan, 3) Uji kompetensi, 4) Penilaian portofolio, 5) Penerbitan sertifikat. Proses ini memastikan bahwa peserta didik benar-benar menguasai keahlian yang dicapai."
+          }
+        ]
+      }
+    ]
+  }
+}
