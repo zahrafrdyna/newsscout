@@ -20,7 +20,8 @@ body {
 
 /* Header Styles */
 header {
-    background-color: #8B4513; /* Brown color */
+    background-color: #8B4513;
+    /* Brown color */
     color: white;
     padding: 1rem 0;
     position: sticky;
@@ -107,7 +108,8 @@ nav ul li a.active {
     margin-top: 2rem;
 }
 
-.btn-primary, .btn-secondary {
+.btn-primary,
+.btn-secondary {
     padding: 0.8rem 1.5rem;
     border: none;
     border-radius: 30px;
@@ -121,7 +123,8 @@ nav ul li a.active {
 }
 
 .btn-primary {
-    background-color: #FFD700; /* Gold color */
+    background-color: #FFD700;
+    /* Gold color */
     color: #8B4513;
 }
 
@@ -572,7 +575,8 @@ footer {
     margin-bottom: 2rem;
 }
 
-.footer-section h3, .footer-section h4 {
+.footer-section h3,
+.footer-section h4 {
     margin-bottom: 1.5rem;
     font-size: 1.3rem;
 }
@@ -601,54 +605,54 @@ footer {
         flex-direction: column;
         text-align: center;
     }
-    
+
     nav ul {
         margin-top: 1rem;
         justify-content: center;
     }
-    
+
     nav ul li {
         margin: 0 0.5rem;
     }
-    
+
     .hero .container {
         flex-direction: column;
     }
-    
+
     .design-info {
         flex-direction: column;
     }
-    
+
     .cta-buttons {
         flex-direction: column;
     }
-    
+
     .dashboard-tiles {
         grid-template-columns: 1fr;
     }
-    
+
     .materi-header h1 {
         font-size: 2rem;
     }
-    
+
     .materi-header p {
         font-size: 1rem;
     }
-    
+
     .nav-tabs {
         flex-direction: column;
         align-items: center;
     }
-    
+
     .tab-btn {
         width: 80%;
     }
-    
+
     .materi-navigation {
         flex-direction: column;
         gap: 1rem;
     }
-    
+
     .nav-btn {
         width: 100%;
     }
@@ -660,32 +664,272 @@ footer {
         opacity: 0;
         transform: translateY(20px);
     }
+
     to {
         opacity: 1;
         transform: translateY(0);
     }
 }
 
-.goal-card, .feature-card, .materi-card {
+.goal-card,
+.feature-card,
+.materi-card {
     animation: fadeIn 0.6s ease forwards;
 }
 
-.goal-card:nth-child(1) { animation-delay: 0.1s; }
-.goal-card:nth-child(2) { animation-delay: 0.2s; }
-.goal-card:nth-child(3) { animation-delay: 0.3s; }
-.goal-card:nth-child(4) { animation-delay: 0.4s; }
-.goal-card:nth-child(5) { animation-delay: 0.5s; }
+.goal-card:nth-child(1) {
+    animation-delay: 0.1s;
+}
 
-.feature-card:nth-child(1) { animation-delay: 0.1s; }
-.feature-card:nth-child(2) { animation-delay: 0.2s; }
-.feature-card:nth-child(3) { animation-delay: 0.3s; }
-.feature-card:nth-child(4) { animation-delay: 0.4s; }
-.feature-card:nth-child(5) { animation-delay: 0.5s; }
-.feature-card:nth-child(6) { animation-delay: 0.6s; }
-.feature-card:nth-child(7) { animation-delay: 0.7s; }
-.feature-card:nth-child(8) { animation-delay: 0.8s; }
+.goal-card:nth-child(2) {
+    animation-delay: 0.2s;
+}
 
-.materi-card:nth-child(1) { animation-delay: 0.1s; }
-.materi-card:nth-child(2) { animation-delay: 0.2s; }
-.materi-card:nth-child(3) { animation-delay: 0.3s; }
-.materi-card:nth-child(4) { animation-delay: 0.4s; }
+.goal-card:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+.goal-card:nth-child(4) {
+    animation-delay: 0.4s;
+}
+
+.goal-card:nth-child(5) {
+    animation-delay: 0.5s;
+}
+
+.feature-card:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.feature-card:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.feature-card:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+.feature-card:nth-child(4) {
+    animation-delay: 0.4s;
+}
+
+.feature-card:nth-child(5) {
+    animation-delay: 0.5s;
+}
+
+.feature-card:nth-child(6) {
+    animation-delay: 0.6s;
+}
+
+.feature-card:nth-child(7) {
+    animation-delay: 0.7s;
+}
+
+.feature-card:nth-child(8) {
+    animation-delay: 0.8s;
+}
+
+.materi-card:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.materi-card:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.materi-card:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+.materi-card:nth-child(4) {
+    animation-delay: 0.4s;
+}
+
+/* Quiz & Evaluasi Styles */
+.section-desc {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 3rem;
+    font-size: 1.1rem;
+    color: #666;
+}
+
+.quiz-info {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 1rem 1rem;
+    font-size: 0.9rem;
+    color: #888;
+    font-weight: 500;
+}
+
+.certificate-empty-state {
+    text-align: center;
+    padding: 4rem 1rem;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.certificate-empty-state img {
+    margin-bottom: 1.5rem;
+}
+
+
+/* Quiz Modal Styles */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+}
+
+.modal-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.quiz-modal {
+    background-color: white;
+    width: 90%;
+    max-width: 600px;
+    border-radius: 15px;
+    overflow: hidden;
+    transform: translateY(20px);
+    transition: all 0.3s ease;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.3);
+}
+
+.modal-overlay.active .quiz-modal {
+    transform: translateY(0);
+}
+
+.quiz-header {
+    background: linear-gradient(135deg, #8B4513 0%, #228B22 100%);
+    color: white;
+    padding: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.quiz-header h3 {
+    margin: 0;
+    font-size: 1.2rem;
+}
+
+.close-quiz {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.5rem;
+    cursor: pointer;
+    opacity: 0.8;
+}
+
+.close-quiz:hover {
+    opacity: 1;
+}
+
+.quiz-body {
+    padding: 2rem;
+}
+
+.question-count {
+    font-size: 0.9rem;
+    color: #888;
+    margin-bottom: 1rem;
+    text-align: right;
+}
+
+.question-text {
+    font-size: 1.2rem;
+    font-weight: 500;
+    margin-bottom: 2rem;
+    color: #333;
+}
+
+.options-grid {
+    display: grid;
+    gap: 1rem;
+}
+
+.option-btn {
+    text-align: left;
+    padding: 1rem;
+    border: 2px solid #eee;
+    background: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-size: 1rem;
+    color: #555;
+}
+
+.option-btn:hover {
+    border-color: #8B4513;
+    background-color: #f9f4f0;
+}
+
+.option-btn.selected {
+    background-color: #8B4513;
+    color: white;
+    border-color: #8B4513;
+}
+
+.option-btn.correct {
+    background-color: #228B22;
+    color: white;
+    border-color: #228B22;
+}
+
+.option-btn.wrong {
+    background-color: #dc3545;
+    color: white;
+    border-color: #dc3545;
+}
+
+.quiz-footer {
+    padding: 1.5rem;
+    border-top: 1px solid #eee;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.quiz-result {
+    text-align: center;
+    padding: 2rem;
+}
+
+.score-circle {
+    width: 120px;
+    height: 120px;
+    background: #8B4513;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 1.5rem;
+    font-weight: bold;
+}
+
+.score-number {
+    font-size: 2.5rem;
+    line-height: 1;
+}
+
+.score-label {
+    font-size: 0.9rem;
+    opacity: 0.8;
+}

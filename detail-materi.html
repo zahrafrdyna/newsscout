@@ -1,12 +1,15 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Detail Materi - Aplikasi Pramuka</title>
     <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
 </head>
+
 <body>
     <!-- Header Section -->
     <header>
@@ -30,9 +33,10 @@
     <section class="detail-materi">
         <div class="container">
             <div class="breadcrumb">
-                <a href="materi.html">Materi</a> > <span id="breadcrumb-category">Kategori</span> > <span id="breadcrumb-title">Judul Materi</span>
+                <a href="materi.html">Materi</a> > <span id="breadcrumb-category">Kategori</span> > <span
+                    id="breadcrumb-title">Judul Materi</span>
             </div>
-            
+
             <div class="materi-header">
                 <h1 id="materi-title">Judul Materi</h1>
                 <div class="materi-meta">
@@ -41,21 +45,21 @@
                     <span id="materi-id">ID Materi</span>
                 </div>
             </div>
-            
+
             <div class="materi-content">
                 <div class="materi-image">
                     <img id="materi-image" src="" alt="Gambar Materi">
                 </div>
-                
+
                 <div class="materi-description">
                     <p id="materi-description">Deskripsi materi akan muncul di sini.</p>
                 </div>
-                
+
                 <div class="materi-sections" id="materi-sections">
                     <!-- Sections will be loaded here dynamically -->
                 </div>
             </div>
-            
+
             <div class="materi-navigation">
                 <button id="prev-materi" class="nav-btn"> Materi Sebelumnya</button>
                 <a href="materi.html" class="btn-secondary">Kembali ke Daftar Materi</a>
@@ -87,7 +91,7 @@
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2025 Aplikasi Pramuka. Hak Cipta Dilindungi.</p>
+                <p>&copy; 2025 Aplikasi Pramuka. Hak Cipta Dilindungi. Created by Zahra Amaliyah Virdiana</p>
             </div>
         </div>
     </footer>
@@ -117,75 +121,75 @@
         async function displayMateri() {
             const materiId = getUrlParameter('id');
             const category = getUrlParameter('category');
-            
+
             if (!materiId || !category) {
                 document.getElementById('materi-title').textContent = 'Materi Tidak Ditemukan';
                 return;
             }
-            
+
             const data = await loadMateriData();
             if (!data) {
                 document.getElementById('materi-title').textContent = 'Gagal Memuat Data';
                 return;
             }
-            
+
             const categoryData = data[category];
             if (!categoryData) {
                 document.getElementById('materi-title').textContent = 'Kategori Tidak Ditemukan';
                 return;
             }
-            
+
             const materiItem = categoryData.items.find(item => item.id === materiId);
             if (!materiItem) {
                 document.getElementById('materi-title').textContent = 'Materi Tidak Ditemukan';
                 return;
             }
-            
+
             // Update breadcrumb
             document.getElementById('breadcrumb-category').textContent = categoryData.title;
             document.getElementById('breadcrumb-title').textContent = materiItem.title;
-            
+
             // Update header
             document.getElementById('materi-title').textContent = materiItem.title;
             document.getElementById('materi-category').textContent = categoryData.title;
             document.getElementById('materi-id').textContent = materiItem.id;
-            
+
             // Update content
             document.getElementById('materi-image').src = materiItem.image;
             document.getElementById('materi-image').alt = materiItem.title;
             document.getElementById('materi-description').textContent = materiItem.content;
-            
+
             // Update sections
             const sectionsContainer = document.getElementById('materi-sections');
             sectionsContainer.innerHTML = '';
-            
+
             materiItem.sections.forEach(section => {
                 const sectionElement = document.createElement('div');
                 sectionElement.className = 'materi-section';
-                
+
                 const titleElement = document.createElement('h3');
                 titleElement.textContent = section.title;
-                
+
                 const contentElement = document.createElement('p');
                 contentElement.textContent = section.content;
-                
+
                 sectionElement.appendChild(titleElement);
                 sectionElement.appendChild(contentElement);
                 sectionsContainer.appendChild(sectionElement);
             });
-            
+
             // Setup navigation
             setupNavigation(data, category, materiItem);
         }
-        
+
         // Setup navigation between materi items
         function setupNavigation(data, currentCategory, currentMateri) {
             const categoryData = data[currentCategory];
             const currentIndex = categoryData.items.findIndex(item => item.id === currentMateri.id);
-            
+
             const prevButton = document.getElementById('prev-materi');
             const nextButton = document.getElementById('next-materi');
-            
+
             // Previous button
             if (currentIndex > 0) {
                 const prevMateri = categoryData.items[currentIndex - 1];
@@ -196,7 +200,7 @@
             } else {
                 prevButton.disabled = true;
             }
-            
+
             // Next button
             if (currentIndex < categoryData.items.length - 1) {
                 const nextMateri = categoryData.items[currentIndex + 1];
@@ -208,11 +212,12 @@
                 nextButton.disabled = true;
             }
         }
-        
+
         // Initialize the page
-        document.addEventListener('DOMContentLoaded', function() {
+        document.addEventListener('DOMContentLoaded', function () {
             displayMateri();
         });
     </script>
 </body>
+
 </html>

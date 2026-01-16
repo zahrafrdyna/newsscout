@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kuis & Evaluasi - Aplikasi Pramuka</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>🔥 Aplikasi Pramuka</h1>
+                <p>Platform Digital untuk Pembelajaran Kepramukaan</p>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="index.html#features">Fitur</a></li>
+                    <li><a href="materi.html">Materi</a></li>
+                    <li><a href="index.html#contact">Kontak</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="materi-header"
+        style="background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1606326608606-aa0b62935f2b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');">
+        <div class="container">
+            <h1>📝 Kuis & Evaluasi</h1>
+            <p>Uji pemahamanmu tentang kepramukaan dengan berbagai kuis dan latihan soal interaktif</p>
+        </div>
+    </section>
+
+    <!-- Navigation Tabs -->
+    <section class="materi-nav">
+        <div class="container">
+            <div class="nav-tabs">
+                <button class="tab-btn active" data-tab="kuis-harian">Kuis Harian</button>
+                <button class="tab-btn" data-tab="latihan">Latihan Soal</button>
+                <button class="tab-btn" data-tab="evaluasi">Evaluasi</button>
+                <button class="tab-btn" data-tab="sertifikat">Sertifikat</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kuis Harian Content -->
+    <section id="kuis-harian" class="materi-content active">
+        <div class="container">
+            <h2>📅 Kuis Harian</h2>
+            <p class="section-desc">Asah pengetahuanmu setiap hari dengan soal-soal ringan seputar kepramukaan.</p>
+            <div class="materi-grid">
+                <div class="materi-card">
+                    <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                        alt="Kuis Siaga">
+                    <h3>Kuis Siaga Hari Ini</h3>
+                    <p>Topik: Dwi Satya & Dwi Dharma</p>
+                    <div class="quiz-info">
+                        <span>⏱️ 5 Menit</span>
+                        <span>📝 10 Soal</span>
+                    </div>
+                    <button class="btn-primary" onclick="startQuiz('siaga')">Mulai Kuis</button>
+                </div>
+                <div class="materi-card">
+                    <img src="https://images.unsplash.com/photo-1546955124-42f21f4814c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                        alt="Kuis Penggalang">
+                    <h3>Kuis Penggalang Hari Ini</h3>
+                    <p>Topik: Sandi Morse & Semaphore</p>
+                    <div class="quiz-info">
+                        <span>⏱️ 10 Menit</span>
+                        <span>📝 15 Soal</span>
+                    </div>
+                    <button class="btn-primary" onclick="startQuiz('penggalang')">Mulai Kuis</button>
+                </div>
+                <div class="materi-card">
+                    <img src="https://images.unsplash.com/photo-1488190211105-8b0e65b80b4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                        alt="Kuis Penegak">
+                    <h3>Kuis Penegak Hari Ini</h3>
+                    <p>Topik: Survival & Navigasi</p>
+                    <div class="quiz-info">
+                        <span>⏱️ 15 Menit</span>
+                        <span>📝 20 Soal</span>
+                    </div>
+                    <button class="btn-primary" onclick="startQuiz('penegak')">Mulai Kuis</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latihan Soal Content -->
+    <section id="latihan" class="materi-content">
+        <div class="container">
+            <h2>📚 Latihan Soal</h2>
+            <p class="section-desc">Kumpulan soal latihan untuk mempersiapkan diri menghadapi ujian SKU & SKK.</p>
+            <div class="materi-grid">
+                <div class="materi-card">
+                    <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                        alt="Latihan Sejarah">
+                    <h3>Sejarah Kepramukaan</h3>
+                    <p>Latihan soal tentang sejarah Boden Powell dan Pramuka Indonesia.</p>
+                    <button class="btn-secondary" onclick="alert('Buka Latihan')">Buka Soal</button>
+                </div>
+                <div class="materi-card">
+                    <img src="https://images.unsplash.com/photo-1585432959315-d9342758f83b?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                        alt="Latihan Sandi">
+                    <h3>Sandi & Kode</h3>
+                    <p>Latihan memecahkan berbagai macam sandi pramuka.</p>
+                    <button class="btn-secondary" onclick="alert('Buka Latihan')">Buka Soal</button>
+                </div>
+                <div class="materi-card">
+                    <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                        alt="Latihan P3K">
+                    <h3>P3K Dasar</h3>
+                    <p>Latihan soal pertolongan pertama pada kecelakaan.</p>
+                    <button class="btn-secondary" onclick="alert('Buka Latihan')">Buka Soal</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Evaluasi Content -->
+    <section id="evaluasi" class="materi-content">
+        <div class="container">
+            <h2>📝 Evaluasi Berkala</h2>
+            <p class="section-desc">Ujian evaluasi untuk mengukur pencapaian SKU dan kenaikan tingkat.</p>
+            <div class="materi-grid">
+                <div class="materi-card">
+                    <img src="https://images.unsplash.com/photo-1554415707-6e8cfc93fe23?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                        alt="Evaluasi SKU Ramu">
+                    <h3>Ujian SKU Ramu</h3>
+                    <p>Evaluasi untuk kenaikan tingkat Penggalang Ramu.</p>
+                    <div class="quiz-info">
+                        <span>⏱️ 60 Menit</span>
+                        <span>📝 50 Soal</span>
+                    </div>
+                    <button class="btn-primary" onclick="startQuiz('sku-ramu')">Ikuti Ujian</button>
+                </div>
+                <div class="materi-card">
+                    <img src="https://images.unsplash.com/photo-1554415707-6e8cfc93fe23?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                        alt="Evaluasi SKU Rakit">
+                    <h3>Ujian SKU Rakit</h3>
+                    <p>Evaluasi untuk kenaikan tingkat Penggalang Rakit.</p>
+                    <div class="quiz-info">
+                        <span>⏱️ 60 Menit</span>
+                        <span>📝 50 Soal</span>
+                    </div>
+                    <button class="btn-primary" onclick="startQuiz('sku-rakit')">Ikuti Ujian</button>
+                </div>
+                <div class="materi-card">
+                    <img src="https://images.unsplash.com/photo-1554415707-6e8cfc93fe23?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                        alt="Evaluasi SKU Terap">
+                    <h3>Ujian SKU Terap</h3>
+                    <p>Evaluasi untuk kenaikan tingkat Penggalang Terap.</p>
+                    <div class="quiz-info">
+                        <span>⏱️ 60 Menit</span>
+                        <span>📝 50 Soal</span>
+                    </div>
+                    <button class="btn-primary" onclick="startQuiz('sku-terap')">Ikuti Ujian</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sertifikat Content -->
+    <section id="sertifikat" class="materi-content">
+        <div class="container">
+            <h2>🏆 Sertifikat Saya</h2>
+            <p class="section-desc">Lihat dan unduh sertifikat pencapaian yang telah kamu raih.</p>
+            <div class="certificate-empty-state">
+                <img src="https://cdn-icons-png.flaticon.com/512/2919/2919600.png" alt="Trophy"
+                    style="width: 100px; opacity: 0.5;">
+                <p>Belum ada sertifikat yang diraih. Ayo kerjakan kuis dan evaluasi!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Aplikasi Pramuka</h3>
+                    <p>Platform digital untuk pembelajaran kepramukaan modern.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Kontak Kami</h4>
+                    <p>Email: info@aplikasipramuka.id</p>
+                    <p>Telepon: +62 123 4567 890</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Ikuti Kami</h4>
+                    <div class="social-icons">
+                        <span>📘 Facebook</span>
+                        <span>📸 Instagram</span>
+                        <span>🐦 Twitter</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Aplikasi Pramuka. Hak Cipta Dilindungi. Created by Zahra Amaliyah Virdiana</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Quiz Modal -->
+    <div class="modal-overlay">
+        <div class="quiz-modal">
+            <div class="quiz-header">
+                <h3 id="quiz-title">Kuis Pramuka</h3>
+                <button class="close-quiz" onclick="closeQuiz()">&times;</button>
+            </div>
+            <div class="quiz-body">
+                <div class="question-count" id="question-count">Soal 1 dari 10</div>
+                <div class="question-text" id="question-text">Apa bunyi Dwi Satya yang pertama?</div>
+                <div class="options-grid">
+                    <!-- Options injected here -->
+                </div>
+            </div>
+            <div class="quiz-result" style="display: none;">
+                <div class="score-circle">
+                    <span class="score-number" id="score-number">100</span>
+                    <span class="score-label">Nilai</span>
+                </div>
+                <h3>Selesai!</h3>
+                <p id="score-text">Kamu menjawab 10 dari 10 soal dengan benar!</p>
+                <button class="btn-primary" onclick="closeQuiz()">Tutup</button>
+            </div>
+            <div class="quiz-footer">
+                <button class="btn-primary" id="next-btn" onclick="nextQuestion()"
+                    style="display: none;">Lanjut</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="quiz-logic.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const tabBtns = document.querySelectorAll('.tab-btn');
+            const materiContents = document.querySelectorAll('.materi-content');
+
+            // Explicitly attach click events to buttons to ensure startQuiz works
+            // Note: inline onclick="startQuiz('...')" is already in HTML but this is a backup
+            // and good practice if we removed inline handlers. 
+            // However, since we defined startQuiz in global scope via quiz-logic.js, 
+            // the inline handlers should work fine.
+
+            function activateTab(tabId) {
+                const targetContent = document.getElementById(tabId);
+                const targetBtn = document.querySelector(`.tab-btn[data-tab="${tabId}"]`);
+
+                if (targetContent && targetBtn) {
+                    tabBtns.forEach(b => b.classList.remove('active'));
+                    materiContents.forEach(c => c.classList.remove('active'));
+
+                    targetBtn.classList.add('active');
+                    targetContent.classList.add('active');
+                }
+            }
+
+            tabBtns.forEach(btn => {
+                btn.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const tabId = this.getAttribute('data-tab');
+                    activateTab(tabId);
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>
